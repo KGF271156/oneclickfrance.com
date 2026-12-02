@@ -525,5 +525,25 @@ window.OCI_DICT_FR = {
  "Please add your name, where you are, and a message.": "Merci d’indiquer votre nom, où vous êtes et un message.",
  "Posting...": "Publication...",
  "Thanks, your post is up! It will show for everyone within a couple of minutes.": "Merci, votre message est publié ! Tout le monde le verra d’ici une à deux minutes.",
- "Something went wrong. Please try again in a moment.": "Une erreur s'est produite. Réessayez dans un instant."
+ "Something went wrong. Please try again in a moment.": "Une erreur s'est produite. Réessayez dans un instant.",
+ /* ---- Newsletter (Mailchimp) ---- */
+ "Free newsletter": "Newsletter gratuite",
+ "France, wherever you are": "La France, où que vous soyez",
+ "The best of OneClick France in your inbox: new stories, what's on, and news from French communities around the world.": "Le meilleur de OneClick France dans votre boîte mail : nouveaux récits, agenda et nouvelles des communautés françaises du monde entier.",
+ "Stay close to home": "Restez proche de chez vous",
+ "Get the best of OneClick France in your inbox.": "Recevez le meilleur de OneClick France dans votre boîte mail.",
+ "First name": "Prénom",
+ "Your email address": "Votre adresse e-mail",
+ "Sign me up": "Je m'inscris",
+ "Free. Unsubscribe any time.": "Gratuit. Désinscription à tout moment.",
+ "Privacy": "Confidentialité",
+ "Close": "Fermer",
+ "Please enter a valid email address.": "Merci d'indiquer une adresse e-mail valide.",
+ "Nearly done! Mailchimp has opened in a new tab to finish signing you up. Then check your inbox and click the confirmation link.": "Presque fini ! Mailchimp s'est ouvert dans un nouvel onglet pour finaliser votre inscription. Vérifiez ensuite votre boîte mail et cliquez sur le lien de confirmation.",
+ "Yes, send me the free OneClick France newsletter.": "Oui, envoyez-moi la newsletter gratuite de OneClick France.",
+ "You can unsubscribe at any time.": "Désinscription possible à tout moment.",
+ "To get the newsletter, please add a valid email address.": "Pour recevoir la newsletter, merci d'indiquer une adresse e-mail valide.",
+ "To finish joining the newsletter, use the Mailchimp tab that opened, then check your inbox.": "Pour finaliser votre inscription à la newsletter, utilisez l'onglet Mailchimp qui s'est ouvert, puis vérifiez votre boîte mail.",
+ "Newsletter.": "Newsletter.",
+ "If you sign up for our newsletter, or tick the newsletter box on the Notice Board, your email address (and first name and location, if given) is sent to Mailchimp, which emails you to confirm before you are added. We only send the newsletter to people who have confirmed. Every newsletter has an unsubscribe link, and you can withdraw your consent at any time.": "Si vous vous inscrivez à notre newsletter, ou cochez la case newsletter sur le tableau d'affichage, votre adresse e-mail (ainsi que votre prénom et votre lieu, si indiqués) est transmise à Mailchimp, qui vous écrit pour confirmer avant de vous ajouter. Nous n'envoyons la newsletter qu'aux personnes qui ont confirmé. Chaque newsletter contient un lien de désinscription et vous pouvez retirer votre consentement à tout moment."
 };
